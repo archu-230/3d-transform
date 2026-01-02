@@ -1,0 +1,20 @@
+.x{
+background-color: blueviolet;
+width: 500px;
+transform: rotatex(150deg);
+}
+.y{
+background-color: deeppink;
+width: 500px;
+transform: rotatey(150deg);
+}
+.normal{
+background-color: blueviolet;
+width: 500px;
+
+}
+.before{
+background-color: deeppink;
+width: 500px;
+
+}
